@@ -1,5 +1,3 @@
-BashudevBhusal/README.md
-
 ## 💫 About Me:
 ## 🧠 AI • Machine Learning • Full Stack Development
 
